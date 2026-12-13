@@ -1,0 +1,38 @@
+{
+  "accuracy": 0.762,
+  "macro_f1": 0.713,
+  "dropout_recall": 0.697,
+  "test_size": 885,
+  "labels": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "confusion_matrix": [
+    [
+      198,
+      52,
+      34
+    ],
+    [
+      28,
+      92,
+      39
+    ],
+    [
+      13,
+      45,
+      384
+    ]
+  ],
+  "top_features": {
+    "Curricular units 2nd sem (approved)": 0.09728420763035785,
+    "Curricular units 2nd sem (grade)": 0.07932696677987834,
+    "Curricular units 1st sem (approved)": 0.06517330753001686,
+    "Curricular units 1st sem (grade)": 0.05498541337207555,
+    "Course": 0.05424526026705417,
+    "Father's occupation": 0.04965613391371829,
+    "Mother's occupation": 0.04324531516811322,
+    "Curricular units 2nd sem (evaluations)": 0.042908922273892605
+  }
+}
